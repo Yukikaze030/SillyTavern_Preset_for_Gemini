@@ -1,0 +1,2 @@
+# SillyTavern_Preset_for_Gemini
+自用Gemini酒馆提示词
